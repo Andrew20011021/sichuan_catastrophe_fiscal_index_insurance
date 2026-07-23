@@ -1,0 +1,17 @@
+# 时序基础时间范围（论文固定区间）
+start_year: 1990
+end_year: 2024
+predict_years: 10  # GM(1,1)预测未来10年财政损失
+base_year: 2013    # GDP平减基准年
+price_year: 2024   # 统一折算至2024年不变价
+
+# 数据单位与灰色模型参数
+unit: "亿元"
+buffer_operator_alpha: 0.5  # 序列平滑缓冲算子系数
+
+# 巨灾保险多情景档位（阶段2仿真使用，提前定义）
+insurance_scenarios:
+  no_insurance: 0        # 基准情景：无保险全额财政承担
+  low_coverage: 300      # 低保额保障
+  medium_coverage: 800   # 对标茂县财政指数保险试点额度
+  high_coverage: 1500    # 高保额全覆盖方案
