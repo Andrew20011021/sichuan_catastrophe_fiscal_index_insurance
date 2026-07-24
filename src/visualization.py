@@ -8,8 +8,8 @@ import yaml
 from src.grey_model import GreyGM11
 from src.index_calculator import FiscalDisasterIndex
 
-# 设置matplotlib中文，防止论文绘图乱码
-plt.rcParams["font.family"] = ["SimHei", "WenQuanYi Micro Hei", "Heiti TC"]
+# 设置matplotlib中文，适配Windows，消除字体缺失警告
+plt.rcParams["font.sans-serif"] = ["SimHei"]
 plt.rcParams["axes.unicode_minus"] = False
 
 # 读取全局配置
