@@ -1,20 +1,24 @@
 # 原始本地大数据，禁止上传GitHub
-data/raw/\*
+data/raw/
+
 # 输出图表与完整结果表
-outputs/figures/\*.png
-outputs/figures/\*.jpg
-outputs/tables/\*.csv
+output/*.png
+output/*.jpg
+output/*.csv
+
 # Python缓存文件
-\_\_pycache\_\_/
-\*.pyc
-\*.pkl
-\*.pickle
+__pycache__/
+*.pyc
+*.pkl
+*.pickle
+
 # 虚拟环境
 venv/
 env/
+
 # Jupyter缓存
-.ipynb\_checkpoints
+.ipynb_checkpoints
+
 # 系统隐藏文件
-.DS\_Store
+.DS_Store
 Thumbs.db
-data/raw/
