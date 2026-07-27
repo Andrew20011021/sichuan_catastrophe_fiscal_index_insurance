@@ -17,3 +17,4 @@ env/
 # 系统隐藏文件
 .DS\_Store
 Thumbs.db
+data/raw/
